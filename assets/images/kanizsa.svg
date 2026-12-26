@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128" fill="currentColor" role="img"><title>Yuan Minghao · Closure</title><style>svg{color:#10273b}.blue{fill:#008caf}@media(prefers-color-scheme:dark){svg{color:#eef7ff}.blue{fill:#50dbef}}</style><path class="blue" d="M32 16L25.5 27.26A13 13 0 1 1 38.5 27.26Z"/>
+ <g transform="translate(-16.5 31)"><path d="M32 16L25.5 27.26A13 13 0 1 1 38.5 27.26Z" transform="rotate(-120 32 16)"/></g>
+ <g transform="translate(16.5 31)"><path d="M32 16L25.5 27.26A13 13 0 1 1 38.5 27.26Z" transform="rotate(120 32 16)"/></g></svg>
